@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drumagick | Link da bio</title>
+<meta name="description" content="Drumagick: músicas, mixes e redes oficiais.">
+<link rel="icon" href="img/avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/cards.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/modal.css">
+</head>
+<body>
+<main class="painel">
+  <header class="topo">
+    <button class="btn-redondo" data-compartilhar type="button" aria-label="Compartilhar perfil"></button>
+  </header>
+  <section class="perfil">
+    <img class="perfil__avatar" alt="Drumagick" width="96" height="96">
+    <h1 class="perfil__nome"></h1>
+  </section>
+  <section class="lista" data-lista></section>
+  <nav class="redes" data-redes aria-label="Redes sociais"></nav>
+  <footer class="rodape">
+    <p class="rodape__links">BMR Música · Drumagick</p>
+  </footer>
+</main>
+<script src="dados/links-dados.js"></script>
+<script src="dados/icones-dados.js"></script>
+<script src="dados/modal-dados.js"></script>
+<script src="js/util.js"></script>
+<script src="js/modal-compartilhar.js"></script>
+<script src="js/render-cards.js"></script>
+<script src="js/render-redes.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

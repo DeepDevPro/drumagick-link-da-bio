@@ -1,0 +1,32 @@
+/* Cards: destaque (capa grande) e itens de lista */
+.card{position:relative;background:#fff;border-radius:8px;box-shadow:.3px .5px .7px rgba(17,17,17,.02),.9px 1.8px 2.1px rgba(17,17,17,.03),2px 4px 5px rgba(17,17,17,.04)}
+.card__ancora,.card__botao{display:block;width:100%;text-align:center}
+.card--destaque .card__ancora{padding:14px 14px 0}
+.card__capa{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.card--destaque .card__linha{min-height:64px}
+.card__linha{display:flex;align-items:center;justify-content:center;min-height:64px;padding:8px 44px}
+.card__texto{font-size:16px;font-weight:500;line-height:1.25}
+.card--destaque .card__texto{font-weight:600}
+.card__linha>div{min-width:0;max-width:100%}
+.card__sub span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card__sub{display:flex;align-items:center;justify-content:center;gap:5px;margin-top:3px;font-size:14px;font-weight:400;color:#6b6b6b}
+.card__sub svg{width:16px;height:16px;flex:none}
+.card__miniatura{position:absolute;left:8px;top:8px;width:48px;height:48px;border-radius:2px;object-fit:cover}
+.card__menu{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;display:grid;place-items:center;border-radius:50%;color:#555}
+.card--destaque .card__menu{top:auto;bottom:14px;transform:none}
+.card__menu svg{width:18px;height:18px}
+.card__menu:hover{background:#f0f0f0}
+.card__embed{display:none;padding:0 12px 12px}
+.card--aberto .card__embed{display:block}
+.card__embed iframe{width:100%;height:152px;border:0;border-radius:12px}
+.card--destaque .card__embed{display:none}
+.card a.card__ancora:hover,.card .card__botao:hover{opacity:.92}
+
+/* Borda animada do primeiro destaque: um brilho que gira em volta do card */
+@property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}
+.card--animado::before{content:"";position:absolute;inset:-3px;border-radius:11px;padding:3px;pointer-events:none;
+  background:conic-gradient(from var(--ang),rgba(255,255,255,0) 0 55%,#ff3d81 70%,#ffb800 82%,#00d4ff 94%,rgba(255,255,255,0));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+  animation:borda-giro 3.2s linear infinite}
+@keyframes borda-giro{to{--ang:360deg}}
+@media(prefers-reduced-motion:reduce){.card--animado::before{animation:none;background:linear-gradient(90deg,#ff3d81,#ffb800,#00d4ff)}}

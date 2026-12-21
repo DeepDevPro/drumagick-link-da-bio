@@ -1,0 +1,25 @@
+/* Base: reset, fundo, painel e cabeçalho do perfil */
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"DM Sans","Link Sans Product",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#000;background:#b4b4b4;min-height:100vh}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+svg{display:block;fill:currentColor}
+.painel{position:relative;max-width:580px;min-height:calc(100vh - 80px);margin:40px auto;padding:28px 27px 36px;border-radius:28px;overflow:hidden;
+  background:radial-gradient(ellipse 80% 40% at 50% 0,#fff 0,rgba(255,255,255,0) 70%),linear-gradient(#dcdcdc,#f1f1f1 40%,#fafafa)}
+.topo{display:flex;justify-content:flex-end}
+.btn-redondo{width:48px;height:48px;border-radius:14px;background:#fff;display:grid;place-items:center;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.btn-redondo svg{width:22px;height:22px}
+.perfil{display:flex;flex-direction:column;align-items:center;margin-top:-4px}
+.perfil__avatar{width:96px;height:96px;border-radius:50%;border:3px solid #fff;object-fit:cover;background:#fff}
+.perfil__nome{margin-top:14px;font-size:24px;font-weight:600;letter-spacing:-.01em}
+.lista{display:flex;flex-direction:column;gap:14px;margin-top:28px}
+.rodape{display:flex;flex-direction:column;align-items:center;gap:26px;margin-top:70px}
+.rodape__links{font-size:14px;text-align:center;line-height:1.55}
+.rodape__links a{margin:0 4px}
+.barra-interna{position:fixed;top:0;left:0;right:0;z-index:9;padding:6px 14px;font:13px sans-serif;background:#111;color:#ddd}
+.barra-interna a{color:#fff;text-decoration:underline}
+@media(max-width:640px){
+  body{background:#fafafa}
+  .painel{margin:0;max-width:none;min-height:100vh;border-radius:0;padding:12px 14px 28px}
+}
