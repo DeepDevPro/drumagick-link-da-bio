@@ -1,6 +1,6 @@
 /* Menu "Share link": abre ao tocar nos três pontinhos de um card (ou no botão do topo) */
 (function (W) {
-  var U = W.BioUtil, aberto = null;
+  var U = W.BioUtil, I = W.BioIdioma, aberto = null;
 
   function trocar(modelo, url, titulo) {
     return modelo.split("{url}").join(encodeURIComponent(url)).split("{titulo}").join(encodeURIComponent(titulo));
@@ -18,7 +18,7 @@
   }
 
   function copiar(url, rotulo) {
-    var fim = function () { rotulo.textContent = "Copiado!"; setTimeout(function () { rotulo.textContent = "Copy link"; }, 1800); };
+    var fim = function () { rotulo.textContent = I.ui("copiado"); setTimeout(function () { rotulo.textContent = I.ui("copiar"); }, 1800); };
     if (navigator.clipboard) navigator.clipboard.writeText(url).then(fim);
     else { var t = document.createElement("textarea"); t.value = url; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); fim(); }
   }
@@ -30,10 +30,10 @@
     fechar();
     var fundo = U.el("div", "modal");
     var caixa = U.el("div", "modal__caixa");
-    caixa.setAttribute("role", "dialog"); caixa.setAttribute("aria-label", "Share link");
+    caixa.setAttribute("role", "dialog"); caixa.setAttribute("aria-label", I.ui("compartilharTitulo"));
     var topo = U.el("div", "modal__topo");
-    topo.appendChild(U.el("strong", "", "Share link"));
-    var x = U.el("button", "modal__fechar", "×"); x.type = "button"; x.setAttribute("aria-label", "Fechar");
+    topo.appendChild(U.el("strong", "", I.ui("compartilharTitulo")));
+    var x = U.el("button", "modal__fechar", "×"); x.type = "button"; x.setAttribute("aria-label", I.ui("fechar"));
     x.addEventListener("click", fechar);
     topo.appendChild(x);
     caixa.appendChild(topo);
@@ -47,7 +47,7 @@
     var fila = U.el("div", "modal__fila");
     var cp = U.el("button", "modal__op"); cp.type = "button";
     var cc = U.el("span", "modal__circulo modal__circulo--copiar"); cc.appendChild(U.icone("link"));
-    var rot = U.el("span", "modal__nome", "Copy link");
+    var rot = U.el("span", "modal__nome", I.ui("copiar"));
     cp.appendChild(cc); cp.appendChild(rot);
     cp.addEventListener("click", function () { copiar(info.url, rot); });
     fila.appendChild(cp);
