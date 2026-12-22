@@ -13,7 +13,7 @@ svg{display:block;fill:currentColor}
 .perfil{display:flex;flex-direction:column;align-items:center;margin-top:-4px}
 .perfil__avatar{width:96px;height:96px;border-radius:50%;border:3px solid #fff;object-fit:cover;background:#fff}
 .perfil__nome{margin-top:14px;font-size:24px;font-weight:600;letter-spacing:-.01em}
-.lista{display:flex;flex-direction:column;gap:14px;margin-top:28px}
+.lista{display:flex;flex-direction:column;gap:22px;margin-top:28px}
 .rodape{display:flex;flex-direction:column;align-items:center;gap:26px;margin-top:70px}
 .rodape__links{font-size:14px;text-align:center;line-height:1.55}
 .rodape__links a{margin:0 4px}
