@@ -3,12 +3,13 @@ window.BIO_DADOS = {
   perfil: { nome: "@drumagick", avatar: "img/avatar.jpg", site: "https://www.drumagick.com.br/" },
   utm: { utm_source: "link_da_bio", utm_medium: "instagram", utm_campaign: "bio_drumagick" },
   /* tipo: "destaque" (capa grande) ou "lista". O primeiro destaque com animado:true ganha a borda em movimento.
-     Para intercalar, basta ir alternando os tipos na ordem desejada. */
+     Para intercalar, basta ir alternando os tipos na ordem desejada.
+     Card com `embed: "url"` em vez de `href` abre o player do Spotify dentro da página (hoje nenhum usa). */
   itens: [
-    { tipo: "destaque", animado: true, titulo: "\"Beautiful Love\" out now!!", href: "https://bmrmusicbrasil.bandcamp.com/album/beautiful-love", imagem: "img/capa-beautiful-love.jpeg" },
-    { tipo: "lista", titulo: "Odisseia Tropical", sub: "Album · Drumagick", sub_icone: "spotify", imagem: "img/capa-odisseia-tropical.jpeg", embed: "https://open.spotify.com/embed/album/4e9p9tX3qrdi4HDuvSAk6A" },
-    { tipo: "lista", titulo: "Playlist - This Is Drumagick", sub: "Playlist · All about Drumagick and drum an...", sub_icone: "spotify", embed: "https://open.spotify.com/embed/playlist/2pBCh11gDyr7qrESzZdXLF" },
-    { tipo: "lista", titulo: "FREE DOWNLOAD - Old School Hardcore Jungle Mix vol.1", href: "https://www.dropbox.com/s/oo1ifjn97veyz77/Old%20School%20Hard%20Core_Jungle%20Live%20Mix%20vol.1.mp3?dl=0", sem_utm: true },
+    { tipo: "destaque", animado: true, titulo: "Drumagick Backstage Rádio", href: "https://backstage.drumagick.com", imagem: "img/capa-backstage.jpg" },
+    { tipo: "lista", titulo: "Playlist - This Is Drumagick", sub: "Playlist · All about Drumagick and drum an...", sub_icone: "spotify", imagem: "img/capa-playlist-this-is.jpeg", href: "https://open.spotify.com/playlist/2pBCh11gDyr7qrESzZdXLF", sem_utm: true },
+    { tipo: "destaque", titulo: "\"Beautiful Love\" out now!!", href: "https://bmrmusicbrasil.bandcamp.com/album/beautiful-love", imagem: "img/capa-beautiful-love.jpeg" },
+    { tipo: "lista", titulo: "Odisseia Tropical", sub: "Album · Drumagick", sub_icone: "spotify", imagem: "img/capa-odisseia-tropical.jpeg", href: "https://open.spotify.com/album/4e9p9tX3qrdi4HDuvSAk6A", sem_utm: true },
     { tipo: "lista", titulo: "Stream music on SoundCloud", href: "https://soundcloud.com/drumagick" },
     { tipo: "lista", titulo: "Mixcloud - Mixes", href: "https://www.mixcloud.com/drumagick/" },
     { tipo: "lista", titulo: "Visit Drumagick website for details", href: "https://www.drumagick.com.br/" }
