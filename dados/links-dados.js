@@ -10,9 +10,9 @@ window.BIO_DADOS = {
     { tipo: "lista", titulo: "Playlist - This Is Drumagick", sub: "Playlist · All about Drumagick and drum an...", sub_icone: "spotify", imagem: "img/capa-playlist-this-is.jpeg", href: "https://open.spotify.com/playlist/2pBCh11gDyr7qrESzZdXLF", sem_utm: true },
     { tipo: "destaque", titulo: "\"Beautiful Love\" out now!!", href: "https://bmrmusicbrasil.bandcamp.com/album/beautiful-love", imagem: "img/capa-beautiful-love.jpeg" },
     { tipo: "lista", titulo: "Odisseia Tropical", sub: "Album · Drumagick", sub_icone: "spotify", imagem: "img/capa-odisseia-tropical.jpeg", href: "https://open.spotify.com/album/4e9p9tX3qrdi4HDuvSAk6A", sem_utm: true },
-    { tipo: "lista", titulo: "Stream music on SoundCloud", href: "https://soundcloud.com/drumagick" },
-    { tipo: "lista", titulo: "Mixcloud - Mixes", href: "https://www.mixcloud.com/drumagick/" },
-    { tipo: "lista", titulo: "Visit Drumagick website for details", href: "https://www.drumagick.com.br/" }
+    { tipo: "destaque", titulo: "Stream music on SoundCloud", href: "https://soundcloud.com/drumagick", imagem: "img/capa-soundcloud.jpg" },
+    { tipo: "lista", titulo: "Mixcloud - Mixes", imagem: "img/capa-mixcloud.jpg", href: "https://www.mixcloud.com/drumagick/" },
+    { tipo: "destaque", titulo: "Visit Drumagick website for details", href: "https://www.drumagick.com.br/", imagem: "img/capa-site.jpg" }
   ],
   redes: [
     { icone: "facebook", nome: "Facebook", href: "https://www.facebook.com/drumagickfanpage" },
