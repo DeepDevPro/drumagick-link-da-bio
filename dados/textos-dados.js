@@ -2,7 +2,6 @@
 window.BIO_TEXTOS = {
   pt: {
     titulo: "Drumagick | Link da bio",
-    descricao: "Drumagick: músicas, mixes e redes oficiais.",
     compartilharPerfil: "Compartilhar perfil",
     compartilhar: "Compartilhar",
     compartilharTitulo: "Compartilhar link",
@@ -14,7 +13,6 @@ window.BIO_TEXTOS = {
   },
   en: {
     titulo: "Drumagick | Link in bio",
-    descricao: "Drumagick: music, mixes and official links.",
     compartilharPerfil: "Share profile",
     compartilhar: "Share",
     compartilharTitulo: "Share link",

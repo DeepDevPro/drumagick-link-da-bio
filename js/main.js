@@ -4,7 +4,6 @@
   document.querySelector(".perfil__avatar").src = D.perfil.avatar;
   document.querySelector(".perfil__nome").textContent = D.perfil.nome;
   document.title = I.ui("titulo");
-  document.querySelector("meta[name=description]").content = I.ui("descricao");
   document.querySelector("[data-rodape]").textContent = I.ui("rodape");
   document.querySelector("[data-redes]").setAttribute("aria-label", I.ui("redes"));
   var share = document.querySelector("[data-compartilhar]");
