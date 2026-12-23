@@ -7,7 +7,7 @@ window.BIO_DADOS = {
      Para intercalar, basta ir alternando os tipos na ordem desejada.
      Card com `embed: "url"` em vez de `href` abre o player do Spotify dentro da página (hoje nenhum usa). */
   itens: [
-    { tipo: "destaque", animado: true, titulo: { pt: "Drumagick Backstage Rádio", en: "Drumagick Backstage Radio" }, href: "https://backstage.drumagick.com", imagem: "img/capa-backstage.jpg" },
+    { tipo: "destaque", animado: true, titulo: "Drumagick Backstage Radio", sub: { pt: "Ouvir grátis", en: "Listen for free" }, href: "https://backstage.drumagick.com", imagem: "img/capa-backstage.jpg" },
     { tipo: "lista", titulo: "Playlist - This Is Drumagick", sub: { pt: "Ouvir no Spotify", en: "Listen on Spotify" }, sub_icone: "spotify", imagem: "img/capa-playlist-this-is.jpeg", href: "https://open.spotify.com/playlist/2pBCh11gDyr7qrESzZdXLF", sem_utm: true },
     { tipo: "destaque", titulo: { pt: "\"Beautiful Love\" já disponível!!", en: "\"Beautiful Love\" out now!!" }, href: "https://bmrmusicbrasil.bandcamp.com/album/beautiful-love", imagem: "img/capa-beautiful-love.jpeg" },
     { tipo: "lista", titulo: "Odisseia Tropical", sub: { pt: "Ouvir no Spotify", en: "Listen on Spotify" }, sub_icone: "spotify", imagem: "img/capa-odisseia-tropical.jpeg", href: "https://open.spotify.com/album/4e9p9tX3qrdi4HDuvSAk6A", sem_utm: true },
